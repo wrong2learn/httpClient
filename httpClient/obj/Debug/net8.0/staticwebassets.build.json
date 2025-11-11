@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "2mSOjlQzMeNcb0XJxsMbl7EYzoRAubxSKYqHjmu4Dwk=",
+  "Source": "httpClient",
+  "BasePath": "_content/httpClient",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
